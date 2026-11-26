@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(mkfs*)",
+      "Bash(wipefs *)",
+      "Bash(diskutil erase*)",
+      "Bash(diskutil partitionDisk *)"
+    ],
+    "ask": [
+      "Bash(sudo *)",
+      "Bash(rm -rf *)",
+      "Bash(rm -fr *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)",
+      "Bash(git push * --force*)",
+      "Bash(git push -f *)",
+      "Bash(docker volume rm *)",
+      "Bash(docker volume prune *)",
+      "Bash(docker system prune *)",
+      "Bash(dropdb *)",
+      "Bash(terraform destroy *)",
+      "Bash(rclone purge *)"
+    ]
+  }
+}
